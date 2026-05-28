@@ -8,6 +8,7 @@ Main notebooks:
 
 - `notebooks/myh_ml_final_lesson.ipynb`
 - `notebooks/myh_fullstack_portal_walkthrough.ipynb`
+- `MODEL_TRAINING_SUMMARY.md` summarizes the model training and dataset choice
 
 Project folders:
 

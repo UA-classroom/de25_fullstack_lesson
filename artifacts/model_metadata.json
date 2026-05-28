@@ -1,5 +1,5 @@
 {
-  "model_name": "extra_trees",
+  "model_name": "optuna_best",
   "target": "is_approved",
   "positive_label": "approved",
   "negative_label": "rejected",
@@ -37,5 +37,21 @@
   "notes": [
     "The model predicts whether a MYH application is approved from fields that exist before the decision.",
     "Post-decision columns such as approved rounds are intentionally excluded."
-  ]
+  ],
+  "lesson_dataset": "myh_applications_for_ml.parquet",
+  "selection_split": "test_2025",
+  "selection_metric": "accuracy",
+  "selected_test_accuracy": 0.6956889264581573,
+  "selected_test_roc_auc": 0.7366332234570793,
+  "optuna_best_family": "xgboost",
+  "optuna_best_params": {
+    "model_family": "xgboost",
+    "xgboost_n_estimators": 400,
+    "xgboost_learning_rate": 0.0760227377175054,
+    "xgboost_max_depth": 5,
+    "xgboost_min_child_weight": 1.6967623618129308,
+    "xgboost_subsample": 0.6635538199864142,
+    "xgboost_colsample_bytree": 0.7021773835060796,
+    "xgboost_reg_lambda": 1.5801849289211358
+  }
 }
