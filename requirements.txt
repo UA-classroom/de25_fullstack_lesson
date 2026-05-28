@@ -1,0 +1,17 @@
+pandas
+openpyxl
+pyarrow
+scikit-learn
+matplotlib
+fastapi
+uvicorn
+streamlit
+requests
+joblib
+nbformat
+nbclient
+optuna
+xgboost
+lightgbm
+catboost
+torch

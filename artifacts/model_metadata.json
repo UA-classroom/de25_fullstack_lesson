@@ -1,0 +1,41 @@
+{
+  "model_name": "extra_trees",
+  "target": "is_approved",
+  "positive_label": "approved",
+  "negative_label": "rejected",
+  "threshold": 0.5,
+  "feature_columns": [
+    "source_year",
+    "education_area",
+    "education_name",
+    "county",
+    "municipality",
+    "yh_credits",
+    "study_form",
+    "study_pace_pct",
+    "provider",
+    "provider_type",
+    "multiple_municipalities",
+    "municipality_count",
+    "degree_type",
+    "sun5_name",
+    "seqf_level",
+    "narrow_occupation_area",
+    "applied_rounds"
+  ],
+  "training_rows": 9842,
+  "source_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "notes": [
+    "The model predicts whether a MYH application is approved from fields that exist before the decision.",
+    "Post-decision columns such as approved rounds are intentionally excluded."
+  ]
+}

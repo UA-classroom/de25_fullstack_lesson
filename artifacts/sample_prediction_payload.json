@@ -1,0 +1,19 @@
+{
+  "source_year": 2025,
+  "education_area": "Teknik och tillverkning",
+  "education_name": "Tågtekniker",
+  "county": "Flera kommuner",
+  "municipality": "Flera kommuner",
+  "yh_credits": 350,
+  "study_form": "Distans",
+  "study_pace_pct": 100,
+  "provider": "John Ericsson Institutet",
+  "provider_type": "Privat",
+  "multiple_municipalities": "yes",
+  "municipality_count": 3.0,
+  "degree_type": "Yrkeshögskoleexamen",
+  "sun5_name": "Utbildningar till tågtekniker",
+  "seqf_level": 5.0,
+  "narrow_occupation_area": "no",
+  "applied_rounds": 3.0
+}
